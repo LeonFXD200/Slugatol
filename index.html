@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neon Frontline</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="shell" aria-label="Neon Frontline arcade game">
+      <canvas
+        id="game"
+        width="960"
+        height="540"
+        aria-label="Neon Frontline playable canvas"
+      ></canvas>
+      <noscript>
+        <p class="fallback">
+          Neon Frontline uses HTML5 Canvas. Enable JavaScript and press Enter to begin.
+        </p>
+      </noscript>
+    </main>
+
+    <script src="src/levels.js" defer></script>
+    <script src="src/cutscenes.js" defer></script>
+    <script src="src/player.js" defer></script>
+    <script src="src/enemies.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
